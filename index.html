@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>Four Operations Calculator | EdBytes Milestone 5</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <p class="eyebrow">EDBYTES · MILESTONE 5</p>
+      <h1>Four operations<span>.</span></h1>
+      <p class="intro">A focused calculator for everyday arithmetic. Enter two numbers and choose an operation.</p>
+    </header>
+
+    <section class="calculator" aria-labelledby="calculator-title">
+      <div class="card-heading">
+        <div>
+          <p class="eyebrow">BASIC ARITHMETIC</p>
+          <h2 id="calculator-title">Calculator</h2>
+        </div>
+        <span class="mark" aria-hidden="true">±</span>
+      </div>
+
+      <div class="inputs">
+        <label for="a">First number
+          <input id="a" type="number" step="any" inputmode="decimal" placeholder="Enter first number">
+        </label>
+        <label for="b">Second number
+          <input id="b" type="number" step="any" inputmode="decimal" placeholder="Enter second number">
+        </label>
+      </div>
+
+      <p class="operation-label">CHOOSE AN OPERATION</p>
+      <div id="operations" class="operations" aria-label="Calculator operations">
+        <button type="button" data-op="+" aria-label="Add"> <span>＋</span> Add</button>
+        <button type="button" data-op="-" aria-label="Subtract"> <span>−</span> Subtract</button>
+        <button type="button" data-op="*" aria-label="Multiply"> <span>×</span> Multiply</button>
+        <button type="button" data-op="/" aria-label="Divide"> <span>÷</span> Divide</button>
+      </div>
+
+      <section class="result-box" aria-live="polite" aria-atomic="true">
+        <p class="result-label">RESULT</p>
+        <p id="result" class="result">Your answer will appear here</p>
+      </section>
+      <button id="clear" class="clear-button" type="button">Clear values</button>
+    </section>
+
+    <footer class="footer">
+      <span>Built with HTML, CSS &amp; JavaScript</span>
+      <span>EdBytes · Full Stack Development</span>
+    </footer>
+  </main>
+</body>
+</html>
